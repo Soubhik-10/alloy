@@ -89,8 +89,8 @@ alloy-chains = { version = "0.2", default-features = false }
 alloy-eip2124 = { version = "0.2.0", default-features = false }
 alloy-eip2930 = { version = "0.2.3", default-features = false }
 alloy-eip7702 = { version = "0.6.3", default-features = false }
-alloy-eip7928 = { version = "0.4", git = "https://github.com/Rimeeeeee/eips", rev = "6f065a69c5fa18dd7b4d7566dbf8997eb0da0cd2", default-features = false }
-alloy-eip8141 = { version = "0.2", git = "https://github.com/Rimeeeeee/eips", rev = "6f065a69c5fa18dd7b4d7566dbf8997eb0da0cd2", default-features = false }
+alloy-eip7928 = { version = "0.4", git = "https://github.com/Rimeeeeee/eips", rev = "b4416bcd351dc9053b49f92e03b5ca90c75af630", default-features = false }
+alloy-eip8141 = { version = "0.2", git = "https://github.com/Rimeeeeee/eips", rev = "b4416bcd351dc9053b49f92e03b5ca90c75af630", default-features = false }
 
 # hardforks
 alloy-hardforks = "0.2.0"
