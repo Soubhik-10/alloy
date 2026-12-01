@@ -269,7 +269,7 @@ dependencies = [
 [[package]]
 name = "alloy-eip7928"
 version = "0.4.13"
-source = "git+https://github.com/Rimeeeeee/eips?rev=4a3bd1ad1964ff9eb37c8b0b8668ac7bdab1d01c#4a3bd1ad1964ff9eb37c8b0b8668ac7bdab1d01c"
+source = "git+https://github.com/Rimeeeeee/eips?rev=b4416bcd351dc9053b49f92e03b5ca90c75af630#b4416bcd351dc9053b49f92e03b5ca90c75af630"
 dependencies = [
  "alloy-primitives",
  "alloy-rlp",
@@ -283,7 +283,7 @@ dependencies = [
 [[package]]
 name = "alloy-eip8141"
 version = "0.2.0"
-source = "git+https://github.com/Rimeeeeee/eips?rev=4a3bd1ad1964ff9eb37c8b0b8668ac7bdab1d01c#4a3bd1ad1964ff9eb37c8b0b8668ac7bdab1d01c"
+source = "git+https://github.com/Rimeeeeee/eips?rev=b4416bcd351dc9053b49f92e03b5ca90c75af630#b4416bcd351dc9053b49f92e03b5ca90c75af630"
 dependencies = [
  "alloy-primitives",
  "alloy-rlp",
